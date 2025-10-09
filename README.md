@@ -2,6 +2,22 @@
 
 Este repositorio contiene el código y los recursos necesarios para el taller de Inteligencia Artificial II.
 
+# Presentaciónes
+
+* LLM en imágenes médicas: [pdf](pdf)
+
+* Chatgpt, Gemini: [pdf](workshop_sochirad.pdf)
+
+
+# MedGemma en Google Colab
+
+
+MedGemma es un modelo multimodal desarrollado por Google Health y DeepMind, diseñado para comprender texto e imágenes médicas. A diferencia de los modelos generales, fue entrenado con datos clínicos y radiológicos, lo que le permite describir hallazgos en radiografías, TAC o resonancias y razonar sobre reportes médicos.
+
+Da click en la siguiente imagen para abrir el notebook en Google Colab:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cgvalle/sochradi_2025_workshop/blob/main/workshop_II.ipynb)
+
 # Imagenes
 
 ### Imagen Sana
@@ -22,12 +38,3 @@ Este repositorio contiene el código y los recursos necesarios para el taller de
 ### Abnormalidad 5
 ![Imagen Enferma](abnormalidad_5.png)
 
-
-# MedGemma en Google Colab
-
-
-MedGemma es un modelo multimodal desarrollado por Google Health y DeepMind, diseñado para comprender texto e imágenes médicas. A diferencia de los modelos generales, fue entrenado con datos clínicos y radiológicos, lo que le permite describir hallazgos en radiografías, TAC o resonancias y razonar sobre reportes médicos.
-
-Da click en la siguiente imagen para abrir el notebook en Google Colab:
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cgvalle/sochradi_2025_workshop/blob/main/workshop_II.ipynb)
