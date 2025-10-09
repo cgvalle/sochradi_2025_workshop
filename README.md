@@ -6,3 +6,7 @@ Este repositorio contiene el código y los recursos necesarios para el taller de
 
 # Imagenes
 
+derrame
+insuficiencia cardiaca congestiva
+
+mal con instrucciones
