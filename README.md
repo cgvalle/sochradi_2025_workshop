@@ -1,24 +1,31 @@
-# SOCHRADI: Workshop Inteligencia Artificial II
+# SOCHRADI 2025 · Workshop de Inteligencia Artificial II
 
-Este repositorio contiene el código y los recursos necesarios para el taller de Inteligencia Artificial II.
+Este repositorio contiene el código, presentaciones y recursos utilizados en el **Taller de Inteligencia Artificial II** desarrollado para **SOCHRADI 2025**.
 
-# Presentaciónes
+---
 
-* LLM en imágenes médicas: [pdf](pdf)
+## Presentaciones
 
-* Chatgpt, Gemini: [pdf](workshop_sochirad.pdf)
+- **LLM en imágenes médicas:** [2025-CChRad-LLMs-pdf.pdf](2025-CChRad-LLMs-pdf.pdf)  
+- **ChatGPT y Gemini en Radiología:** [workshop_sochirad.pdf](workshop_sochirad.pdf)
 
+---
 
-# MedGemma en Google Colab
+## MedGemma en Google Colab
 
+**MedGemma** es un modelo multimodal desarrollado por **Google Health** y **DeepMind**, diseñado para comprender tanto texto como imágenes médicas.  
+A diferencia de los modelos generales, **MedGemma** fue entrenado con datos clínicos y radiológicos, lo que le permite:
 
-MedGemma es un modelo multimodal desarrollado por Google Health y DeepMind, diseñado para comprender texto e imágenes médicas. A diferencia de los modelos generales, fue entrenado con datos clínicos y radiológicos, lo que le permite describir hallazgos en radiografías, TAC o resonancias y razonar sobre reportes médicos.
+- Describir hallazgos en radiografías, TAC y resonancias.  
+- Razonar sobre reportes médicos escritos en lenguaje natural.  
 
-Da click en la siguiente imagen para abrir el notebook en Google Colab:
+Haz clic en la siguiente imagen para abrir el notebook en Google Colab:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cgvalle/sochradi_2025_workshop/blob/main/workshop_II.ipynb)
 
-# Imagenes
+---
+
+## Imágenes de ejemplo
 
 ### Imagen Sana
 ![Imagen Sana](rx_sano.png)
@@ -37,4 +44,3 @@ Da click en la siguiente imagen para abrir el notebook en Google Colab:
 
 ### Abnormalidad 5
 ![Imagen Enferma](abnormalidad_5.png)
-
